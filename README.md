@@ -14,7 +14,7 @@ Beyond the two models, the project includes:
 - **attribute arithmetic** (adding a smile), Extension 2;
 - an **entanglement analysis** between smile and gender, with a correction by orthogonal projection.
 
-**Colab notebook:** `<PUBLIC COLAB LINK>`
+**Colab notebook:** `<https://colab.research.google.com/drive/1RbQ4PYqRsyijfi3-G7kssAFfnW2ZqaS9>`
 **Technical report (IEEE format, PDF):** `report/` · **Presentation (15 min):** `presentation/`
 
 ---
